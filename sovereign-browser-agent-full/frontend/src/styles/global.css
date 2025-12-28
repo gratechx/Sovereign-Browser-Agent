@@ -1,0 +1,24 @@
+
+:root {
+  --bg: #020617;
+  --surface: #0f172a;
+  --accent: #06b6d4;
+  --accent2: #8b5cf6;
+  --text: #f1f5f9;
+  --text2: #94a3b8;
+  --success: #10b981;
+  --warning: #f59e0b;
+  --error: #ef4444;
+}
+html, body, #__next { height: 100%; }
+body { background: var(--bg); color: var(--text); margin: 0; font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu; }
+.app { display: flex; height: 100%; }
+.left { width: 60%; border-right: 1px solid #0b1220; background: var(--surface); backdrop-filter: blur(10px); }
+.right { width: 40%; }
+.statusbar { position: sticky; top: 0; display: flex; gap: 16px; padding: 8px 12px; background: rgba(15,23,42,0.8); border-bottom: 1px solid #0b1220; }
+.indicator { display: inline-flex; align-items: center; gap: 8px; color: var(--text2); }
+.inputbar { padding: 12px; border-top: 1px solid #0b1220; }
+.input { width: 100%; padding: 12px; background: #0b1324; border: 1px solid #12223a; border-radius: 8px; color: var(--text); outline: none; }
+.input:focus { border-color: var(--accent); box-shadow: 0 0 10px rgba(6,182,212,0.3); }
+.message { padding: 8px 12px; color: var(--text2); }
+.reasoning { padding: 8px 12px; color: var(--accent); }
